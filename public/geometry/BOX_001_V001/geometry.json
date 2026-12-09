@@ -1,0 +1,949 @@
+{
+  "sample_id": "BOX_001_V001",
+  "box_id": "BOX_001",
+  "structure_name": "Straight Tuck End",
+  "unit": "mm",
+  "dimensions": {
+    "L": 80,
+    "W": 60,
+    "H": 120,
+    "glue_tab": 15,
+    "tuck_depth": 15,
+    "dust_flap_depth": 30.0
+  },
+  "panels": [
+    {
+      "panel_id": "FRONT",
+      "vertices": [
+        [
+          15,
+          75
+        ],
+        [
+          95,
+          75
+        ],
+        [
+          95,
+          195
+        ],
+        [
+          15,
+          195
+        ]
+      ],
+      "area_mm2": 9600.0
+    },
+    {
+      "panel_id": "SIDE_A",
+      "vertices": [
+        [
+          95,
+          75
+        ],
+        [
+          155,
+          75
+        ],
+        [
+          155,
+          195
+        ],
+        [
+          95,
+          195
+        ]
+      ],
+      "area_mm2": 7200.0
+    },
+    {
+      "panel_id": "BACK",
+      "vertices": [
+        [
+          155,
+          75
+        ],
+        [
+          235,
+          75
+        ],
+        [
+          235,
+          195
+        ],
+        [
+          155,
+          195
+        ]
+      ],
+      "area_mm2": 9600.0
+    },
+    {
+      "panel_id": "SIDE_B",
+      "vertices": [
+        [
+          235,
+          75
+        ],
+        [
+          295,
+          75
+        ],
+        [
+          295,
+          195
+        ],
+        [
+          235,
+          195
+        ]
+      ],
+      "area_mm2": 7200.0
+    },
+    {
+      "panel_id": "GLUE_TAB",
+      "vertices": [
+        [
+          15,
+          75
+        ],
+        [
+          15,
+          195
+        ],
+        [
+          0,
+          190
+        ],
+        [
+          0,
+          80
+        ]
+      ],
+      "area_mm2": 1725.0
+    },
+    {
+      "panel_id": "TOP_PANEL",
+      "vertices": [
+        [
+          15,
+          15
+        ],
+        [
+          95,
+          15
+        ],
+        [
+          95,
+          75
+        ],
+        [
+          15,
+          75
+        ]
+      ],
+      "area_mm2": 4800.0
+    },
+    {
+      "panel_id": "TOP_TUCK",
+      "vertices": [
+        [
+          15,
+          15
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          95,
+          15
+        ]
+      ],
+      "area_mm2": 1125.0
+    },
+    {
+      "panel_id": "TOP_DUST_A",
+      "vertices": [
+        [
+          95,
+          75
+        ],
+        [
+          100,
+          45.0
+        ],
+        [
+          150,
+          45.0
+        ],
+        [
+          155,
+          75
+        ]
+      ],
+      "area_mm2": 1650.0
+    },
+    {
+      "panel_id": "TOP_DUST_B",
+      "vertices": [
+        [
+          235,
+          75
+        ],
+        [
+          240,
+          45.0
+        ],
+        [
+          290,
+          45.0
+        ],
+        [
+          295,
+          75
+        ]
+      ],
+      "area_mm2": 1650.0
+    },
+    {
+      "panel_id": "BOTTOM_PANEL",
+      "vertices": [
+        [
+          15,
+          195
+        ],
+        [
+          95,
+          195
+        ],
+        [
+          95,
+          255
+        ],
+        [
+          15,
+          255
+        ]
+      ],
+      "area_mm2": 4800.0
+    },
+    {
+      "panel_id": "BOTTOM_TUCK",
+      "vertices": [
+        [
+          15,
+          255
+        ],
+        [
+          20,
+          270
+        ],
+        [
+          90,
+          270
+        ],
+        [
+          95,
+          255
+        ]
+      ],
+      "area_mm2": 1125.0
+    },
+    {
+      "panel_id": "BOTTOM_DUST_A",
+      "vertices": [
+        [
+          95,
+          195
+        ],
+        [
+          100,
+          225.0
+        ],
+        [
+          150,
+          225.0
+        ],
+        [
+          155,
+          195
+        ]
+      ],
+      "area_mm2": 1650.0
+    },
+    {
+      "panel_id": "BOTTOM_DUST_B",
+      "vertices": [
+        [
+          235,
+          195
+        ],
+        [
+          240,
+          225.0
+        ],
+        [
+          290,
+          225.0
+        ],
+        [
+          295,
+          195
+        ]
+      ],
+      "area_mm2": 1650.0
+    }
+  ],
+  "cut_lines": [
+    {
+      "id": "CUT_001",
+      "start": [
+        0,
+        80
+      ],
+      "end": [
+        0,
+        190
+      ],
+      "panel_ids": [
+        "GLUE_TAB"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_002",
+      "start": [
+        0,
+        80
+      ],
+      "end": [
+        15,
+        75
+      ],
+      "panel_ids": [
+        "GLUE_TAB"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_003",
+      "start": [
+        0,
+        190
+      ],
+      "end": [
+        15,
+        195
+      ],
+      "panel_ids": [
+        "GLUE_TAB"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_004",
+      "start": [
+        15,
+        15
+      ],
+      "end": [
+        15,
+        75
+      ],
+      "panel_ids": [
+        "TOP_PANEL"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_005",
+      "start": [
+        15,
+        15
+      ],
+      "end": [
+        20,
+        0
+      ],
+      "panel_ids": [
+        "TOP_TUCK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_006",
+      "start": [
+        15,
+        195
+      ],
+      "end": [
+        15,
+        255
+      ],
+      "panel_ids": [
+        "BOTTOM_PANEL"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_007",
+      "start": [
+        15,
+        255
+      ],
+      "end": [
+        20,
+        270
+      ],
+      "panel_ids": [
+        "BOTTOM_TUCK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_008",
+      "start": [
+        20,
+        0
+      ],
+      "end": [
+        90,
+        0
+      ],
+      "panel_ids": [
+        "TOP_TUCK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_009",
+      "start": [
+        20,
+        270
+      ],
+      "end": [
+        90,
+        270
+      ],
+      "panel_ids": [
+        "BOTTOM_TUCK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_010",
+      "start": [
+        90,
+        0
+      ],
+      "end": [
+        95,
+        15
+      ],
+      "panel_ids": [
+        "TOP_TUCK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_011",
+      "start": [
+        90,
+        270
+      ],
+      "end": [
+        95,
+        255
+      ],
+      "panel_ids": [
+        "BOTTOM_TUCK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_012",
+      "start": [
+        95,
+        15
+      ],
+      "end": [
+        95,
+        75
+      ],
+      "panel_ids": [
+        "TOP_PANEL"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_013",
+      "start": [
+        95,
+        75
+      ],
+      "end": [
+        100,
+        45.0
+      ],
+      "panel_ids": [
+        "TOP_DUST_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_014",
+      "start": [
+        95,
+        195
+      ],
+      "end": [
+        95,
+        255
+      ],
+      "panel_ids": [
+        "BOTTOM_PANEL"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_015",
+      "start": [
+        95,
+        195
+      ],
+      "end": [
+        100,
+        225.0
+      ],
+      "panel_ids": [
+        "BOTTOM_DUST_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_016",
+      "start": [
+        100,
+        45.0
+      ],
+      "end": [
+        150,
+        45.0
+      ],
+      "panel_ids": [
+        "TOP_DUST_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_017",
+      "start": [
+        100,
+        225.0
+      ],
+      "end": [
+        150,
+        225.0
+      ],
+      "panel_ids": [
+        "BOTTOM_DUST_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_018",
+      "start": [
+        150,
+        45.0
+      ],
+      "end": [
+        155,
+        75
+      ],
+      "panel_ids": [
+        "TOP_DUST_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_019",
+      "start": [
+        150,
+        225.0
+      ],
+      "end": [
+        155,
+        195
+      ],
+      "panel_ids": [
+        "BOTTOM_DUST_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_020",
+      "start": [
+        155,
+        75
+      ],
+      "end": [
+        235,
+        75
+      ],
+      "panel_ids": [
+        "BACK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_021",
+      "start": [
+        155,
+        195
+      ],
+      "end": [
+        235,
+        195
+      ],
+      "panel_ids": [
+        "BACK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_022",
+      "start": [
+        235,
+        75
+      ],
+      "end": [
+        240,
+        45.0
+      ],
+      "panel_ids": [
+        "TOP_DUST_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_023",
+      "start": [
+        235,
+        195
+      ],
+      "end": [
+        240,
+        225.0
+      ],
+      "panel_ids": [
+        "BOTTOM_DUST_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_024",
+      "start": [
+        240,
+        45.0
+      ],
+      "end": [
+        290,
+        45.0
+      ],
+      "panel_ids": [
+        "TOP_DUST_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_025",
+      "start": [
+        240,
+        225.0
+      ],
+      "end": [
+        290,
+        225.0
+      ],
+      "panel_ids": [
+        "BOTTOM_DUST_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_026",
+      "start": [
+        290,
+        45.0
+      ],
+      "end": [
+        295,
+        75
+      ],
+      "panel_ids": [
+        "TOP_DUST_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_027",
+      "start": [
+        290,
+        225.0
+      ],
+      "end": [
+        295,
+        195
+      ],
+      "panel_ids": [
+        "BOTTOM_DUST_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_028",
+      "start": [
+        295,
+        75
+      ],
+      "end": [
+        295,
+        195
+      ],
+      "panel_ids": [
+        "SIDE_B"
+      ],
+      "type": "cut"
+    }
+  ],
+  "crease_lines": [
+    {
+      "id": "CREASE_001",
+      "start": [
+        15,
+        15
+      ],
+      "end": [
+        95,
+        15
+      ],
+      "panel_ids": [
+        "TOP_PANEL",
+        "TOP_TUCK"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_002",
+      "start": [
+        15,
+        75
+      ],
+      "end": [
+        15,
+        195
+      ],
+      "panel_ids": [
+        "FRONT",
+        "GLUE_TAB"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_003",
+      "start": [
+        15,
+        75
+      ],
+      "end": [
+        95,
+        75
+      ],
+      "panel_ids": [
+        "FRONT",
+        "TOP_PANEL"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_004",
+      "start": [
+        15,
+        195
+      ],
+      "end": [
+        95,
+        195
+      ],
+      "panel_ids": [
+        "FRONT",
+        "BOTTOM_PANEL"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_005",
+      "start": [
+        15,
+        255
+      ],
+      "end": [
+        95,
+        255
+      ],
+      "panel_ids": [
+        "BOTTOM_PANEL",
+        "BOTTOM_TUCK"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_006",
+      "start": [
+        95,
+        75
+      ],
+      "end": [
+        95,
+        195
+      ],
+      "panel_ids": [
+        "FRONT",
+        "SIDE_A"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_007",
+      "start": [
+        95,
+        75
+      ],
+      "end": [
+        155,
+        75
+      ],
+      "panel_ids": [
+        "SIDE_A",
+        "TOP_DUST_A"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_008",
+      "start": [
+        95,
+        195
+      ],
+      "end": [
+        155,
+        195
+      ],
+      "panel_ids": [
+        "SIDE_A",
+        "BOTTOM_DUST_A"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_009",
+      "start": [
+        155,
+        75
+      ],
+      "end": [
+        155,
+        195
+      ],
+      "panel_ids": [
+        "SIDE_A",
+        "BACK"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_010",
+      "start": [
+        235,
+        75
+      ],
+      "end": [
+        235,
+        195
+      ],
+      "panel_ids": [
+        "BACK",
+        "SIDE_B"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_011",
+      "start": [
+        235,
+        75
+      ],
+      "end": [
+        295,
+        75
+      ],
+      "panel_ids": [
+        "SIDE_B",
+        "TOP_DUST_B"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_012",
+      "start": [
+        235,
+        195
+      ],
+      "end": [
+        295,
+        195
+      ],
+      "panel_ids": [
+        "SIDE_B",
+        "BOTTOM_DUST_B"
+      ],
+      "type": "crease"
+    }
+  ],
+  "fold_angles": {
+    "SIDE_A": 90,
+    "BACK": 90,
+    "SIDE_B": 90,
+    "GLUE_TAB": -90,
+    "TOP_PANEL": -90,
+    "TOP_TUCK": -90,
+    "TOP_DUST_A": -90,
+    "TOP_DUST_B": -90,
+    "BOTTOM_PANEL": 90,
+    "BOTTOM_TUCK": 90,
+    "BOTTOM_DUST_A": 90,
+    "BOTTOM_DUST_B": 90
+  },
+  "net_area_mm2": 53775.0,
+  "net_area_cm2": 537.75,
+  "bounding_width_mm": 295,
+  "bounding_height_mm": 270,
+  "bounding_area_mm2": 79650,
+  "bounding_rectangle_fill_pct": 67.51,
+  "validation": {
+    "positive_panel_areas": true,
+    "expected_crease_count": true,
+    "overlap_test_completed": false,
+    "thickness_compensation": false,
+    "closure_collision_test": false,
+    "physical_test_completed": false,
+    "production_ready": false,
+    "training_eligible": false,
+    "status": "concept_geometry_generated"
+  }
+}

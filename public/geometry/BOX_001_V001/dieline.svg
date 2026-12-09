@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 315 290">
+<polygon points="15,75 95,75 95,195 15,195" fill="#f3e9d6"/>
+<polygon points="95,75 155,75 155,195 95,195" fill="#f3e9d6"/>
+<polygon points="155,75 235,75 235,195 155,195" fill="#f3e9d6"/>
+<polygon points="235,75 295,75 295,195 235,195" fill="#f3e9d6"/>
+<polygon points="15,75 15,195 0,190 0,80" fill="#f3e9d6"/>
+<polygon points="15,15 95,15 95,75 15,75" fill="#f3e9d6"/>
+<polygon points="15,15 20,0 90,0 95,15" fill="#f3e9d6"/>
+<polygon points="95,75 100,45.0 150,45.0 155,75" fill="#f3e9d6"/>
+<polygon points="235,75 240,45.0 290,45.0 295,75" fill="#f3e9d6"/>
+<polygon points="15,195 95,195 95,255 15,255" fill="#f3e9d6"/>
+<polygon points="15,255 20,270 90,270 95,255" fill="#f3e9d6"/>
+<polygon points="95,195 100,225.0 150,225.0 155,195" fill="#f3e9d6"/>
+<polygon points="235,195 240,225.0 290,225.0 295,195" fill="#f3e9d6"/>
+<line x1="0" y1="80" x2="0" y2="190" stroke="#d64545" stroke-width="0.6" />
+<line x1="0" y1="80" x2="15" y2="75" stroke="#d64545" stroke-width="0.6" />
+<line x1="0" y1="190" x2="15" y2="195" stroke="#d64545" stroke-width="0.6" />
+<line x1="15" y1="15" x2="15" y2="75" stroke="#d64545" stroke-width="0.6" />
+<line x1="15" y1="15" x2="20" y2="0" stroke="#d64545" stroke-width="0.6" />
+<line x1="15" y1="195" x2="15" y2="255" stroke="#d64545" stroke-width="0.6" />
+<line x1="15" y1="255" x2="20" y2="270" stroke="#d64545" stroke-width="0.6" />
+<line x1="20" y1="0" x2="90" y2="0" stroke="#d64545" stroke-width="0.6" />
+<line x1="20" y1="270" x2="90" y2="270" stroke="#d64545" stroke-width="0.6" />
+<line x1="90" y1="0" x2="95" y2="15" stroke="#d64545" stroke-width="0.6" />
+<line x1="90" y1="270" x2="95" y2="255" stroke="#d64545" stroke-width="0.6" />
+<line x1="95" y1="15" x2="95" y2="75" stroke="#d64545" stroke-width="0.6" />
+<line x1="95" y1="75" x2="100" y2="45.0" stroke="#d64545" stroke-width="0.6" />
+<line x1="95" y1="195" x2="95" y2="255" stroke="#d64545" stroke-width="0.6" />
+<line x1="95" y1="195" x2="100" y2="225.0" stroke="#d64545" stroke-width="0.6" />
+<line x1="100" y1="45.0" x2="150" y2="45.0" stroke="#d64545" stroke-width="0.6" />
+<line x1="100" y1="225.0" x2="150" y2="225.0" stroke="#d64545" stroke-width="0.6" />
+<line x1="150" y1="45.0" x2="155" y2="75" stroke="#d64545" stroke-width="0.6" />
+<line x1="150" y1="225.0" x2="155" y2="195" stroke="#d64545" stroke-width="0.6" />
+<line x1="155" y1="75" x2="235" y2="75" stroke="#d64545" stroke-width="0.6" />
+<line x1="155" y1="195" x2="235" y2="195" stroke="#d64545" stroke-width="0.6" />
+<line x1="235" y1="75" x2="240" y2="45.0" stroke="#d64545" stroke-width="0.6" />
+<line x1="235" y1="195" x2="240" y2="225.0" stroke="#d64545" stroke-width="0.6" />
+<line x1="240" y1="45.0" x2="290" y2="45.0" stroke="#d64545" stroke-width="0.6" />
+<line x1="240" y1="225.0" x2="290" y2="225.0" stroke="#d64545" stroke-width="0.6" />
+<line x1="290" y1="45.0" x2="295" y2="75" stroke="#d64545" stroke-width="0.6" />
+<line x1="290" y1="225.0" x2="295" y2="195" stroke="#d64545" stroke-width="0.6" />
+<line x1="295" y1="75" x2="295" y2="195" stroke="#d64545" stroke-width="0.6" />
+<line x1="15" y1="15" x2="95" y2="15" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="15" y1="75" x2="15" y2="195" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="15" y1="75" x2="95" y2="75" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="15" y1="195" x2="95" y2="195" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="15" y1="255" x2="95" y2="255" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="95" y1="75" x2="95" y2="195" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="95" y1="75" x2="155" y2="75" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="95" y1="195" x2="155" y2="195" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="155" y1="75" x2="155" y2="195" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="235" y1="75" x2="235" y2="195" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="235" y1="75" x2="295" y2="75" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<line x1="235" y1="195" x2="295" y2="195" stroke="#3278c6" stroke-width="0.6" stroke-dasharray="3 2"/>
+<text x="55.0" y="135.0" font-size="3.2" text-anchor="middle" fill="#53665c">FRONT</text>
+<text x="125.0" y="135.0" font-size="3.2" text-anchor="middle" fill="#53665c">SIDE_A</text>
+<text x="195.0" y="135.0" font-size="3.2" text-anchor="middle" fill="#53665c">BACK</text>
+<text x="265.0" y="135.0" font-size="3.2" text-anchor="middle" fill="#53665c">SIDE_B</text>
+<text x="7.5" y="135.0" font-size="3.2" text-anchor="middle" fill="#53665c">GLUE_TAB</text>
+<text x="55.0" y="45.0" font-size="3.2" text-anchor="middle" fill="#53665c">TOP_PANEL</text>
+<text x="55.0" y="7.5" font-size="3.2" text-anchor="middle" fill="#53665c">TOP_TUCK</text>
+<text x="125.0" y="60.0" font-size="3.2" text-anchor="middle" fill="#53665c">TOP_DUST_A</text>
+<text x="265.0" y="60.0" font-size="3.2" text-anchor="middle" fill="#53665c">TOP_DUST_B</text>
+<text x="55.0" y="225.0" font-size="3.2" text-anchor="middle" fill="#53665c">BOTTOM_PANEL</text>
+<text x="55.0" y="262.5" font-size="3.2" text-anchor="middle" fill="#53665c">BOTTOM_TUCK</text>
+<text x="125.0" y="210.0" font-size="3.2" text-anchor="middle" fill="#53665c">BOTTOM_DUST_A</text>
+<text x="265.0" y="210.0" font-size="3.2" text-anchor="middle" fill="#53665c">BOTTOM_DUST_B</text>
+</svg>

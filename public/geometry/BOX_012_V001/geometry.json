@@ -1,0 +1,948 @@
+{
+  "sample_id": "BOX_012_V001",
+  "box_id": "BOX_012",
+  "structure_name": "Regular Slotted Container",
+  "unit": "mm",
+  "dimensions": {
+    "L": 200,
+    "W": 150,
+    "H": 150,
+    "glue_tab": 25,
+    "flap_depth": 75.0
+  },
+  "panels": [
+    {
+      "panel_id": "GLUE_TAB",
+      "vertices": [
+        [
+          25,
+          75.0
+        ],
+        [
+          25,
+          225.0
+        ],
+        [
+          0,
+          217.0
+        ],
+        [
+          0,
+          83.0
+        ]
+      ],
+      "area_mm2": 3550.0
+    },
+    {
+      "panel_id": "FRONT",
+      "vertices": [
+        [
+          25,
+          75.0
+        ],
+        [
+          225,
+          75.0
+        ],
+        [
+          225,
+          225.0
+        ],
+        [
+          25,
+          225.0
+        ]
+      ],
+      "area_mm2": 30000.0
+    },
+    {
+      "panel_id": "TOP_FLAP_FRONT",
+      "vertices": [
+        [
+          25,
+          75.0
+        ],
+        [
+          26,
+          0.0
+        ],
+        [
+          224,
+          0.0
+        ],
+        [
+          225,
+          75.0
+        ]
+      ],
+      "area_mm2": 14925.0
+    },
+    {
+      "panel_id": "BOTTOM_FLAP_FRONT",
+      "vertices": [
+        [
+          25,
+          225.0
+        ],
+        [
+          26,
+          300.0
+        ],
+        [
+          224,
+          300.0
+        ],
+        [
+          225,
+          225.0
+        ]
+      ],
+      "area_mm2": 14925.0
+    },
+    {
+      "panel_id": "SIDE_A",
+      "vertices": [
+        [
+          225,
+          75.0
+        ],
+        [
+          375,
+          75.0
+        ],
+        [
+          375,
+          225.0
+        ],
+        [
+          225,
+          225.0
+        ]
+      ],
+      "area_mm2": 22500.0
+    },
+    {
+      "panel_id": "TOP_FLAP_SIDE_A",
+      "vertices": [
+        [
+          225,
+          75.0
+        ],
+        [
+          226,
+          0.0
+        ],
+        [
+          374,
+          0.0
+        ],
+        [
+          375,
+          75.0
+        ]
+      ],
+      "area_mm2": 11175.0
+    },
+    {
+      "panel_id": "BOTTOM_FLAP_SIDE_A",
+      "vertices": [
+        [
+          225,
+          225.0
+        ],
+        [
+          226,
+          300.0
+        ],
+        [
+          374,
+          300.0
+        ],
+        [
+          375,
+          225.0
+        ]
+      ],
+      "area_mm2": 11175.0
+    },
+    {
+      "panel_id": "BACK",
+      "vertices": [
+        [
+          375,
+          75.0
+        ],
+        [
+          575,
+          75.0
+        ],
+        [
+          575,
+          225.0
+        ],
+        [
+          375,
+          225.0
+        ]
+      ],
+      "area_mm2": 30000.0
+    },
+    {
+      "panel_id": "TOP_FLAP_BACK",
+      "vertices": [
+        [
+          375,
+          75.0
+        ],
+        [
+          376,
+          0.0
+        ],
+        [
+          574,
+          0.0
+        ],
+        [
+          575,
+          75.0
+        ]
+      ],
+      "area_mm2": 14925.0
+    },
+    {
+      "panel_id": "BOTTOM_FLAP_BACK",
+      "vertices": [
+        [
+          375,
+          225.0
+        ],
+        [
+          376,
+          300.0
+        ],
+        [
+          574,
+          300.0
+        ],
+        [
+          575,
+          225.0
+        ]
+      ],
+      "area_mm2": 14925.0
+    },
+    {
+      "panel_id": "SIDE_B",
+      "vertices": [
+        [
+          575,
+          75.0
+        ],
+        [
+          725,
+          75.0
+        ],
+        [
+          725,
+          225.0
+        ],
+        [
+          575,
+          225.0
+        ]
+      ],
+      "area_mm2": 22500.0
+    },
+    {
+      "panel_id": "TOP_FLAP_SIDE_B",
+      "vertices": [
+        [
+          575,
+          75.0
+        ],
+        [
+          576,
+          0.0
+        ],
+        [
+          724,
+          0.0
+        ],
+        [
+          725,
+          75.0
+        ]
+      ],
+      "area_mm2": 11175.0
+    },
+    {
+      "panel_id": "BOTTOM_FLAP_SIDE_B",
+      "vertices": [
+        [
+          575,
+          225.0
+        ],
+        [
+          576,
+          300.0
+        ],
+        [
+          724,
+          300.0
+        ],
+        [
+          725,
+          225.0
+        ]
+      ],
+      "area_mm2": 11175.0
+    }
+  ],
+  "cut_lines": [
+    {
+      "id": "CUT_001",
+      "start": [
+        0,
+        83.0
+      ],
+      "end": [
+        0,
+        217.0
+      ],
+      "panel_ids": [
+        "GLUE_TAB"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_002",
+      "start": [
+        0,
+        83.0
+      ],
+      "end": [
+        25,
+        75.0
+      ],
+      "panel_ids": [
+        "GLUE_TAB"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_003",
+      "start": [
+        0,
+        217.0
+      ],
+      "end": [
+        25,
+        225.0
+      ],
+      "panel_ids": [
+        "GLUE_TAB"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_004",
+      "start": [
+        25,
+        75.0
+      ],
+      "end": [
+        26,
+        0.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_FRONT"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_005",
+      "start": [
+        25,
+        225.0
+      ],
+      "end": [
+        26,
+        300.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_FRONT"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_006",
+      "start": [
+        26,
+        0.0
+      ],
+      "end": [
+        224,
+        0.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_FRONT"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_007",
+      "start": [
+        26,
+        300.0
+      ],
+      "end": [
+        224,
+        300.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_FRONT"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_008",
+      "start": [
+        224,
+        0.0
+      ],
+      "end": [
+        225,
+        75.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_FRONT"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_009",
+      "start": [
+        224,
+        300.0
+      ],
+      "end": [
+        225,
+        225.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_FRONT"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_010",
+      "start": [
+        225,
+        75.0
+      ],
+      "end": [
+        226,
+        0.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_SIDE_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_011",
+      "start": [
+        225,
+        225.0
+      ],
+      "end": [
+        226,
+        300.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_SIDE_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_012",
+      "start": [
+        226,
+        0.0
+      ],
+      "end": [
+        374,
+        0.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_SIDE_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_013",
+      "start": [
+        226,
+        300.0
+      ],
+      "end": [
+        374,
+        300.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_SIDE_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_014",
+      "start": [
+        374,
+        0.0
+      ],
+      "end": [
+        375,
+        75.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_SIDE_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_015",
+      "start": [
+        374,
+        300.0
+      ],
+      "end": [
+        375,
+        225.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_SIDE_A"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_016",
+      "start": [
+        375,
+        75.0
+      ],
+      "end": [
+        376,
+        0.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_BACK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_017",
+      "start": [
+        375,
+        225.0
+      ],
+      "end": [
+        376,
+        300.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_BACK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_018",
+      "start": [
+        376,
+        0.0
+      ],
+      "end": [
+        574,
+        0.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_BACK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_019",
+      "start": [
+        376,
+        300.0
+      ],
+      "end": [
+        574,
+        300.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_BACK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_020",
+      "start": [
+        574,
+        0.0
+      ],
+      "end": [
+        575,
+        75.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_BACK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_021",
+      "start": [
+        574,
+        300.0
+      ],
+      "end": [
+        575,
+        225.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_BACK"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_022",
+      "start": [
+        575,
+        75.0
+      ],
+      "end": [
+        576,
+        0.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_SIDE_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_023",
+      "start": [
+        575,
+        225.0
+      ],
+      "end": [
+        576,
+        300.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_SIDE_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_024",
+      "start": [
+        576,
+        0.0
+      ],
+      "end": [
+        724,
+        0.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_SIDE_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_025",
+      "start": [
+        576,
+        300.0
+      ],
+      "end": [
+        724,
+        300.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_SIDE_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_026",
+      "start": [
+        724,
+        0.0
+      ],
+      "end": [
+        725,
+        75.0
+      ],
+      "panel_ids": [
+        "TOP_FLAP_SIDE_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_027",
+      "start": [
+        724,
+        300.0
+      ],
+      "end": [
+        725,
+        225.0
+      ],
+      "panel_ids": [
+        "BOTTOM_FLAP_SIDE_B"
+      ],
+      "type": "cut"
+    },
+    {
+      "id": "CUT_028",
+      "start": [
+        725,
+        75.0
+      ],
+      "end": [
+        725,
+        225.0
+      ],
+      "panel_ids": [
+        "SIDE_B"
+      ],
+      "type": "cut"
+    }
+  ],
+  "crease_lines": [
+    {
+      "id": "CREASE_001",
+      "start": [
+        25,
+        75.0
+      ],
+      "end": [
+        25,
+        225.0
+      ],
+      "panel_ids": [
+        "GLUE_TAB",
+        "FRONT"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_002",
+      "start": [
+        25,
+        75.0
+      ],
+      "end": [
+        225,
+        75.0
+      ],
+      "panel_ids": [
+        "FRONT",
+        "TOP_FLAP_FRONT"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_003",
+      "start": [
+        25,
+        225.0
+      ],
+      "end": [
+        225,
+        225.0
+      ],
+      "panel_ids": [
+        "FRONT",
+        "BOTTOM_FLAP_FRONT"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_004",
+      "start": [
+        225,
+        75.0
+      ],
+      "end": [
+        225,
+        225.0
+      ],
+      "panel_ids": [
+        "FRONT",
+        "SIDE_A"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_005",
+      "start": [
+        225,
+        75.0
+      ],
+      "end": [
+        375,
+        75.0
+      ],
+      "panel_ids": [
+        "SIDE_A",
+        "TOP_FLAP_SIDE_A"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_006",
+      "start": [
+        225,
+        225.0
+      ],
+      "end": [
+        375,
+        225.0
+      ],
+      "panel_ids": [
+        "SIDE_A",
+        "BOTTOM_FLAP_SIDE_A"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_007",
+      "start": [
+        375,
+        75.0
+      ],
+      "end": [
+        375,
+        225.0
+      ],
+      "panel_ids": [
+        "SIDE_A",
+        "BACK"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_008",
+      "start": [
+        375,
+        75.0
+      ],
+      "end": [
+        575,
+        75.0
+      ],
+      "panel_ids": [
+        "BACK",
+        "TOP_FLAP_BACK"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_009",
+      "start": [
+        375,
+        225.0
+      ],
+      "end": [
+        575,
+        225.0
+      ],
+      "panel_ids": [
+        "BACK",
+        "BOTTOM_FLAP_BACK"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_010",
+      "start": [
+        575,
+        75.0
+      ],
+      "end": [
+        575,
+        225.0
+      ],
+      "panel_ids": [
+        "BACK",
+        "SIDE_B"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_011",
+      "start": [
+        575,
+        75.0
+      ],
+      "end": [
+        725,
+        75.0
+      ],
+      "panel_ids": [
+        "SIDE_B",
+        "TOP_FLAP_SIDE_B"
+      ],
+      "type": "crease"
+    },
+    {
+      "id": "CREASE_012",
+      "start": [
+        575,
+        225.0
+      ],
+      "end": [
+        725,
+        225.0
+      ],
+      "panel_ids": [
+        "SIDE_B",
+        "BOTTOM_FLAP_SIDE_B"
+      ],
+      "type": "crease"
+    }
+  ],
+  "fold_angles": {
+    "SIDE_A": 90,
+    "BACK": 90,
+    "SIDE_B": 90,
+    "GLUE_TAB": -90,
+    "TOP_FLAP_FRONT": -90,
+    "BOTTOM_FLAP_FRONT": 90,
+    "TOP_FLAP_SIDE_A": -90,
+    "BOTTOM_FLAP_SIDE_A": 90,
+    "TOP_FLAP_BACK": -90,
+    "BOTTOM_FLAP_BACK": 90,
+    "TOP_FLAP_SIDE_B": -90,
+    "BOTTOM_FLAP_SIDE_B": 90
+  },
+  "net_area_mm2": 212950.0,
+  "net_area_cm2": 2129.5,
+  "bounding_width_mm": 725,
+  "bounding_height_mm": 300.0,
+  "bounding_area_mm2": 217500.0,
+  "bounding_rectangle_fill_pct": 97.91,
+  "validation": {
+    "positive_panel_areas": true,
+    "expected_crease_count": true,
+    "overlap_test_completed": false,
+    "thickness_compensation": false,
+    "closure_collision_test": false,
+    "physical_test_completed": false,
+    "production_ready": false,
+    "training_eligible": false,
+    "status": "concept_geometry_generated"
+  }
+}

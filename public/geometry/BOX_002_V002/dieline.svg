@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="319mm" height="324mm" viewBox="-12 -12 319 324">
+<g id="panels" fill="#f2f4f6">
+<polygon id="FRONT" points="15,75 95,75 95,225 15,225"/>
+<polygon id="SIDE_A" points="95,75 155,75 155,225 95,225"/>
+<polygon id="BACK" points="155,75 235,75 235,225 155,225"/>
+<polygon id="SIDE_B" points="235,75 295,75 295,225 235,225"/>
+<polygon id="GLUE_TAB" points="15,75 15,225 0,220 0,80"/>
+<polygon id="TOP_PANEL" points="15,15 95,15 95,75 15,75"/>
+<polygon id="TOP_TUCK" points="15,15 20,0 90,0 95,15"/>
+<polygon id="TOP_DUST_A" points="95,75 100,45.0 150,45.0 155,75"/>
+<polygon id="TOP_DUST_B" points="235,75 240,45.0 290,45.0 295,75"/>
+<polygon id="BOTTOM_PANEL" points="155,225 235,225 235,285 155,285"/>
+<polygon id="BOTTOM_TUCK" points="155,285 160,300 230,300 235,285"/>
+<polygon id="BOTTOM_DUST_A" points="95,225 100,255.0 150,255.0 155,225"/>
+<polygon id="BOTTOM_DUST_B" points="235,225 240,255.0 290,255.0 295,225"/>
+</g>
+<g id="cutting_lines" stroke="#D64545" stroke-width="0.35" fill="none">
+<line id="CUT_001" x1="0" y1="80" x2="0" y2="220"/>
+<line id="CUT_002" x1="0" y1="80" x2="15" y2="75"/>
+<line id="CUT_003" x1="0" y1="220" x2="15" y2="225"/>
+<line id="CUT_004" x1="15" y1="15" x2="15" y2="75"/>
+<line id="CUT_005" x1="15" y1="15" x2="20" y2="0"/>
+<line id="CUT_006" x1="15" y1="225" x2="95" y2="225"/>
+<line id="CUT_007" x1="20" y1="0" x2="90" y2="0"/>
+<line id="CUT_008" x1="90" y1="0" x2="95" y2="15"/>
+<line id="CUT_009" x1="95" y1="15" x2="95" y2="75"/>
+<line id="CUT_010" x1="95" y1="75" x2="100" y2="45.0"/>
+<line id="CUT_011" x1="95" y1="225" x2="100" y2="255.0"/>
+<line id="CUT_012" x1="100" y1="45.0" x2="150" y2="45.0"/>
+<line id="CUT_013" x1="100" y1="255.0" x2="150" y2="255.0"/>
+<line id="CUT_014" x1="150" y1="45.0" x2="155" y2="75"/>
+<line id="CUT_015" x1="150" y1="255.0" x2="155" y2="225"/>
+<line id="CUT_016" x1="155" y1="75" x2="235" y2="75"/>
+<line id="CUT_017" x1="155" y1="225" x2="155" y2="285"/>
+<line id="CUT_018" x1="155" y1="285" x2="160" y2="300"/>
+<line id="CUT_019" x1="160" y1="300" x2="230" y2="300"/>
+<line id="CUT_020" x1="230" y1="300" x2="235" y2="285"/>
+<line id="CUT_021" x1="235" y1="75" x2="240" y2="45.0"/>
+<line id="CUT_022" x1="235" y1="225" x2="235" y2="285"/>
+<line id="CUT_023" x1="235" y1="225" x2="240" y2="255.0"/>
+<line id="CUT_024" x1="240" y1="45.0" x2="290" y2="45.0"/>
+<line id="CUT_025" x1="240" y1="255.0" x2="290" y2="255.0"/>
+<line id="CUT_026" x1="290" y1="45.0" x2="295" y2="75"/>
+<line id="CUT_027" x1="290" y1="255.0" x2="295" y2="225"/>
+<line id="CUT_028" x1="295" y1="75" x2="295" y2="225"/>
+</g>
+<g id="creasing_lines" stroke="#3278C6" stroke-width="0.35" stroke-dasharray="2,1" fill="none">
+<line id="CREASE_001" x1="15" y1="15" x2="95" y2="15"/>
+<line id="CREASE_002" x1="15" y1="75" x2="15" y2="225"/>
+<line id="CREASE_003" x1="15" y1="75" x2="95" y2="75"/>
+<line id="CREASE_004" x1="95" y1="75" x2="95" y2="225"/>
+<line id="CREASE_005" x1="95" y1="75" x2="155" y2="75"/>
+<line id="CREASE_006" x1="95" y1="225" x2="155" y2="225"/>
+<line id="CREASE_007" x1="155" y1="75" x2="155" y2="225"/>
+<line id="CREASE_008" x1="155" y1="225" x2="235" y2="225"/>
+<line id="CREASE_009" x1="155" y1="285" x2="235" y2="285"/>
+<line id="CREASE_010" x1="235" y1="75" x2="235" y2="225"/>
+<line id="CREASE_011" x1="235" y1="75" x2="295" y2="75"/>
+<line id="CREASE_012" x1="235" y1="225" x2="295" y2="225"/>
+</g>
+<g id="panel_labels" font-family="Arial" font-size="3.5" text-anchor="middle" fill="#333333">
+<text x="55.0" y="150.0">FRONT</text>
+<text x="125.0" y="150.0">SIDE_A</text>
+<text x="195.0" y="150.0">BACK</text>
+<text x="265.0" y="150.0">SIDE_B</text>
+<text x="7.5" y="150.0">GLUE_TAB</text>
+<text x="55.0" y="45.0">TOP_PANEL</text>
+<text x="55.0" y="7.5">TOP_TUCK</text>
+<text x="125.0" y="60.0">TOP_DUST_A</text>
+<text x="265.0" y="60.0">TOP_DUST_B</text>
+<text x="195.0" y="255.0">BOTTOM_PANEL</text>
+<text x="195.0" y="292.5">BOTTOM_TUCK</text>
+<text x="125.0" y="240.0">BOTTOM_DUST_A</text>
+<text x="265.0" y="240.0">BOTTOM_DUST_B</text>
+</g>
+</svg>
